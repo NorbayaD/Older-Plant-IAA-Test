@@ -178,7 +178,9 @@ Fisher's exact test: p = `r sprintf("%.2f", curl_p)`.
 ## Data notes
 
 - One day 0 Fv/Fm reading for plant 11 was typed as 0.93 and corrected to 0.83.
-- Day 7 curl counts left blank in the notes mean no curling was seen, so they are entered as 0.
+- Day 7 curl counts left blank in the notes mean no curling was seen, so they are entered as 0.\
+
+#testing to view updates
 
 ```{r session}
 sessionInfo()
