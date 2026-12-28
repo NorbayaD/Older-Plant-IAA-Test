@@ -2,11 +2,7 @@
 title: "IAA dose pilot 1: one-year-old *Pinus taeda*"
 author: "Norbaya Jameela Durr"
 date: "December 28, 2026"
-output:
-  html_document:
-    toc: true
-    toc_float: true
-    df_print: kable
+output: github_document
 ---
 
 ```{r setup, include=FALSE}
@@ -48,7 +44,7 @@ kable(transform(doses, M = signif(M, 3), mg = signif(mg, 3)),
 Needle readings are averaged first, because the plant is the replicate. Lengths were read in inches and are converted to cm.
 
 ```{r data}
-d <- read.csv("C:/Users/norba/Downloads/iaa_pilot1.csv",
+d <- read.csv("data/iaa_pilot1.csv",
               colClasses = c(fvfm_day0 = "character", fvfm_day7 = "character"))
 d$treatment <- factor(d$treatment, levels = c("control", "low", "medium", "high"))
 
